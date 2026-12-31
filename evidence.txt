@@ -1,0 +1,16 @@
+fetched the all commits 
+remote: Enumerating objects: 6, done.
+remote: Counting objects: 100% (6/6), done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 6 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (6/6), 1.79 KiB | 87.00 KiB/s, done.
+From https://github.com/MKSanjana14/1KS25AI044-study-guide
+ * [new branch]      main       -> origin/main
+ 
+
+
+pulled all the files
+$ git pull --ff-only origin master
+From https://github.com/MKSanjana14/1KS25AI044-study-guide
+ * branch            master     -> FETCH_HEAD
+Already up to date.
